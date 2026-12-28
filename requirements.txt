@@ -1,0 +1,22 @@
+# Núcleo numérico e dados
+# Modelagem e classificação
+# Visualização e app
+# Notebooks e utilitários
+imbalanced-learn
+imblearn
+ipykernel
+ipywidgets
+joblib
+jupyter
+matplotlib
+nbformat
+numpy
+optuna
+pandas
+plotly
+pyarrow
+scikit-learn
+scipy
+streamlit
+tqdm
+xgboost
